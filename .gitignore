@@ -1,0 +1,20 @@
+# Ignore virtual environment
+venv/
+env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore build files
+build/
+dist/
+*.spec
+
+# Ignore dataset and logs if you want
+dataset/
+attendance_logs/
+
+# Ignore system files
+*.DS_Store
+Thumbs.db
